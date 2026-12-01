@@ -1,0 +1,746 @@
+<title>Drª Fernanda Crestani</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Clínica odontológica em Curitiba: cirurgiã-dentista, implantodontia, reabilitação oral e implantes dentários. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Figtree:wght@400;500;600&display=swap">
+<style>
+/* Layout: página única. Hero assimétrico com arco rosa e dente desenhado; seções alternam branco e rosa muito claro; WhatsApp sempre à vista. */
+:root {
+  --bg: #ffffff;
+  --bg-soft: #fff6f8;
+  --bg-tint: #fdeaf0;
+  --card: #ffffff;
+  --line: #f1d6df;
+  --ink: #34242b;
+  --ink-soft: #6a565e;
+  --rose-wash: #fbd9e3;
+  --rose-mid: #f2a9bf;
+  --accent: #b4476b;
+  --btn-bg: #b4476b;
+  --btn-fg: #ffffff;
+  --btn-hover: #9a3a5a;
+  --wa: #1fa855;
+  --wa-fg: #ffffff;
+  --glass: rgba(255, 255, 255, .84);
+  --shadow: 0 14px 34px -16px rgba(180, 71, 107, .35);
+  --shadow-soft: 0 6px 18px -10px rgba(120, 50, 75, .25);
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 24px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1b1317; --bg-soft: #231a1f; --bg-tint: #2c1f26; --card: #261c21;
+    --line: #3d2b34; --ink: #f6e9ee; --ink-soft: #c6adb7;
+    --rose-wash: #4a2a38; --rose-mid: #8a4a62;
+    --accent: #f29bb7; --btn-bg: #ee86a8; --btn-fg: #2a0f1a; --btn-hover: #f39cb9;
+    --wa: #2bc06a; --wa-fg: #08210f; --glass: rgba(27, 19, 23, .84);
+    --shadow: 0 14px 34px -16px rgba(0, 0, 0, .7); --shadow-soft: 0 6px 18px -10px rgba(0, 0, 0, .6);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1b1317; --bg-soft: #231a1f; --bg-tint: #2c1f26; --card: #261c21;
+  --line: #3d2b34; --ink: #f6e9ee; --ink-soft: #c6adb7;
+  --rose-wash: #4a2a38; --rose-mid: #8a4a62;
+  --accent: #f29bb7; --btn-bg: #ee86a8; --btn-fg: #2a0f1a; --btn-hover: #f39cb9;
+  --wa: #2bc06a; --wa-fg: #08210f; --glass: rgba(27, 19, 23, .84);
+  --shadow: 0 14px 34px -16px rgba(0, 0, 0, .7); --shadow-soft: 0 6px 18px -10px rgba(0, 0, 0, .6);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased; overflow-x: hidden;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  z-index: 40; background: var(--bg);
+}
+img, svg { max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+
+.wrap {
+  max-width: 1160px; margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.section { padding-block: clamp(60px, 9vw, 112px); scroll-margin-top: 72px; }
+.section.soft { background: var(--bg-soft); }
+.eyebrow {
+  font-size: .78rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--accent); display: inline-flex; align-items: center; gap: 10px;
+}
+.eyebrow::before { content: ""; width: 28px; height: 1.5px; background: currentColor; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; letter-spacing: -.015em; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 6.6vw, 4.7rem); line-height: 1.04; }
+h2 { font-size: clamp(1.95rem, 4.2vw, 3rem); line-height: 1.1; }
+h3 { font-size: 1.4rem; line-height: 1.2; font-weight: 500; }
+h1 em, h2 em { font-style: italic; color: var(--accent); }
+.lead { font-size: 1.125rem; color: var(--ink-soft); max-width: 56ch; }
+.sec-head { display: grid; gap: 14px; max-width: 640px; margin-bottom: clamp(32px, 5vw, 56px); }
+
+/* Botões */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  font: 600 1rem/1 var(--font-body); text-decoration: none; cursor: pointer;
+  padding: 17px 28px; border-radius: 999px; border: 1.5px solid transparent;
+  background: var(--btn-bg); color: var(--btn-fg);
+  box-shadow: var(--shadow); transition: transform .25s ease, background .25s ease, box-shadow .25s ease;
+}
+.btn:hover { background: var(--btn-hover); transform: translateY(-2px); }
+.btn svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); box-shadow: none; }
+.btn.ghost:hover { background: var(--bg-tint); }
+.btn.sm { padding: 12px 20px; font-size: .92rem; }
+.btn.wa { background: var(--wa); color: var(--wa-fg); }
+.btn.wa:hover { background: var(--wa); filter: brightness(1.08); }
+
+/* Header */
+.site-header {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30;
+  background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; min-width: 0; }
+.brand-mark {
+  width: 40px; height: 40px; border-radius: 14px; background: var(--rose-wash);
+  display: grid; place-items: center; flex: none;
+}
+.brand-mark svg { width: 22px; height: 26px; }
+.brand-text { display: grid; line-height: 1.15; min-width: 0; }
+.brand-text strong { font-family: var(--font-display); font-weight: 500; font-size: 1.12rem; white-space: nowrap; }
+.brand-text small { font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-soft); }
+.nav { display: flex; align-items: center; gap: 4px; }
+.nav a:not(.btn) { text-decoration: none; font-size: .95rem; font-weight: 500; padding: 10px 12px; border-radius: 999px; color: var(--ink-soft); transition: color .2s, background .2s; }
+.nav a:not(.btn):hover { color: var(--ink); background: var(--bg-tint); }
+.nav .btn { margin-left: 8px; }
+.burger { display: none; width: 44px; height: 44px; border-radius: 14px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; place-items: center; }
+.burger span, .burger span::before, .burger span::after { display: block; width: 18px; height: 2px; background: currentColor; border-radius: 2px; position: relative; content: ""; transition: transform .25s, background .25s; }
+.burger span::before { position: absolute; top: -6px; }
+.burger span::after { position: absolute; top: 6px; }
+.burger[aria-expanded="true"] span { background: transparent; }
+.burger[aria-expanded="true"] span::before { transform: translateY(6px) rotate(45deg); }
+.burger[aria-expanded="true"] span::after { transform: translateY(-6px) rotate(-45deg); }
+@media (max-width: 960px) {
+  .burger { display: grid; }
+  .nav {
+    position: absolute; left: 0; right: 0; top: 100%; display: none; flex-direction: column; align-items: stretch; gap: 2px;
+    background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: var(--shadow-soft);
+    padding: 12px max(16px, env(safe-area-inset-right, 0px)) 18px max(16px, env(safe-area-inset-left, 0px));
+  }
+  .nav.open { display: flex; }
+  .nav a:not(.btn) { padding: 14px 12px; font-size: 1.02rem; }
+  .nav .btn { margin: 10px 0 0; }
+}
+
+/* Hero */
+.hero {
+  background:
+    radial-gradient(60% 55% at 85% 20%, var(--rose-wash) 0%, transparent 70%),
+    radial-gradient(40% 40% at 0% 100%, var(--bg-tint) 0%, transparent 70%),
+    var(--bg);
+  padding-block: clamp(40px, 7vw, 88px) clamp(56px, 8vw, 104px);
+}
+.hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+.hero-grid > * { min-width: 0; }
+.hero-copy { display: grid; gap: 26px; justify-items: start; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.status {
+  display: inline-flex; align-items: center; gap: 10px; font-size: .9rem; font-weight: 500;
+  padding: 8px 16px 8px 12px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--ink-soft);
+}
+.dot { width: 9px; height: 9px; border-radius: 50%; background: var(--rose-mid); }
+.status[data-open="true"] .dot { background: var(--wa); box-shadow: 0 0 0 4px color-mix(in srgb, var(--wa) 22%, transparent); }
+.hero-notes { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .92rem; color: var(--ink-soft); }
+.hero-notes span { display: inline-flex; align-items: center; gap: 8px; }
+.hero-notes svg { width: 16px; height: 16px; stroke: var(--accent); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.hero-art { position: relative; width: 100%; max-width: 480px; justify-self: center; aspect-ratio: 480 / 540; }
+.hero-art > svg { width: 100%; height: 100%; display: block; }
+.chip {
+  position: absolute; background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow-soft);
+  border-radius: 18px; padding: 11px 16px; font-size: .88rem; font-weight: 500; display: flex; align-items: center; gap: 10px; line-height: 1.25;
+}
+.chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
+.chip.a { left: -2%; top: 16%; }
+.chip.b { right: -2%; bottom: 30%; }
+.chip.c { left: 6%; bottom: 8%; }
+@media (max-width: 860px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-art { max-width: 380px; }
+}
+.f-wash { fill: var(--rose-wash); } .f-tint { fill: var(--bg-tint); } .f-bg { fill: var(--bg); } .f-mid { fill: var(--rose-mid); }
+.s-accent { stroke: var(--accent); fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.f-accent { fill: var(--accent); }
+
+/* Sobre */
+.about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+.about-grid > * { min-width: 0; }
+.portrait {
+  position: relative; aspect-ratio: 4 / 5; border-radius: 220px 220px var(--radius) var(--radius);
+  background: linear-gradient(170deg, var(--rose-wash), var(--bg-tint)); overflow: hidden; box-shadow: var(--shadow);
+  display: grid; place-items: center; max-width: 440px; width: 100%;
+}
+.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.portrait .ph { display: grid; gap: 6px; justify-items: center; text-align: center; padding: 24px; }
+.portrait .ph b { font-family: var(--font-display); font-weight: 300; font-size: clamp(3.5rem, 9vw, 5.5rem); color: var(--accent); line-height: 1; }
+.portrait .ph span { font-size: .82rem; color: var(--ink-soft); max-width: 22ch; }
+.about-copy { display: grid; gap: 22px; }
+.about-copy p { color: var(--ink-soft); max-width: 60ch; }
+.facts { display: grid; gap: 0; margin-top: 6px; border-top: 1px solid var(--line); }
+.facts li { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.facts dt, .facts .k { font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
+.todo { display: inline-block; font-size: .92rem; color: var(--ink-soft); padding: 3px 12px; border: 1.5px dashed var(--rose-mid); border-radius: 999px; }
+@media (max-width: 860px) {
+  .about-grid { grid-template-columns: 1fr; }
+  .portrait { margin-inline: auto; max-width: 340px; }
+  .facts li { grid-template-columns: 1fr; gap: 6px; }
+}
+
+/* Serviços */
+.services { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.service {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+  display: flex; flex-direction: column; box-shadow: var(--shadow-soft); transition: transform .3s ease, box-shadow .3s ease; min-width: 0;
+}
+.service:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+.service .art { aspect-ratio: 16 / 11; background: linear-gradient(160deg, var(--rose-wash), var(--bg-tint)); display: grid; place-items: center; }
+.service .art svg { width: 44%; max-height: 78%; }
+.service .body { padding: 22px 22px 24px; display: grid; gap: 10px; flex: 1; align-content: start; }
+.service p { color: var(--ink-soft); font-size: .96rem; }
+.service a.more { margin-top: 8px; font-weight: 600; font-size: .92rem; color: var(--accent); text-decoration: none; display: inline-flex; gap: 8px; align-items: center; }
+.service a.more:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 1060px) { .services { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .services { grid-template-columns: 1fr; } }
+
+/* Diferenciais */
+.why-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(32px, 6vw, 88px); align-items: start; }
+.why-grid > * { min-width: 0; }
+.why-intro { display: grid; gap: 18px; position: sticky; top: 100px; }
+.why-list li { display: grid; grid-template-columns: 56px 1fr; gap: 20px; padding: 26px 0; border-top: 1px solid var(--line); }
+.why-list li:last-child { border-bottom: 1px solid var(--line); }
+.why-list .ic { width: 56px; height: 56px; border-radius: 18px; background: var(--rose-wash); display: grid; place-items: center; }
+.why-list .ic svg { width: 26px; height: 26px; stroke: var(--accent); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.why-list p { color: var(--ink-soft); margin-top: 6px; max-width: 54ch; }
+@media (max-width: 860px) { .why-grid { grid-template-columns: 1fr; } .why-intro { position: static; } }
+
+/* Depoimentos */
+.quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.quote {
+  background: var(--card); border: 1.5px dashed var(--rose-mid); border-radius: var(--radius); padding: 28px; display: grid; gap: 18px; align-content: start; min-width: 0;
+}
+.quote .mark { font-family: var(--font-display); font-size: 3.6rem; line-height: .6; color: var(--rose-mid); height: 26px; }
+.quote blockquote { margin: 0; color: var(--ink-soft); font-size: 1.02rem; }
+.quote footer { display: flex; align-items: center; gap: 12px; font-size: .9rem; color: var(--ink-soft); }
+.quote .av { width: 40px; height: 40px; border-radius: 50%; background: var(--bg-tint); border: 1px solid var(--line); flex: none; }
+.stars { display: flex; gap: 3px; }
+.stars svg { width: 16px; height: 16px; fill: var(--rose-mid); }
+.q-note { margin-top: 22px; font-size: .88rem; color: var(--ink-soft); }
+@media (max-width: 960px) { .quotes { grid-template-columns: 1fr; } }
+
+/* Agendamento */
+.book { background: linear-gradient(135deg, var(--rose-wash), var(--bg-tint)); position: relative; overflow: hidden; }
+.book::after { content: ""; position: absolute; width: 420px; height: 420px; border-radius: 50%; right: -120px; top: -160px; background: var(--bg); opacity: .35; pointer-events: none; }
+.book-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1.3fr .7fr; gap: 40px; align-items: center; }
+.book-inner > * { min-width: 0; }
+.book-copy { display: grid; gap: 20px; justify-items: start; }
+.book .steps { display: grid; gap: 14px; font-size: .96rem; color: var(--ink-soft); }
+.book .steps li { display: flex; gap: 12px; align-items: flex-start; }
+.book .steps svg { width: 20px; height: 20px; stroke: var(--accent); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; margin-top: 3px; }
+.book .panel { background: var(--card); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); border: 1px solid var(--line); display: grid; gap: 16px; }
+.book .panel .num { font-family: var(--font-display); font-size: 1.5rem; font-weight: 500; }
+@media (max-width: 860px) { .book-inner { grid-template-columns: 1fr; } }
+
+/* Localização */
+.loc-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 24px; align-items: stretch; }
+.loc-grid > * { min-width: 0; }
+.loc-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(24px, 4vw, 40px); display: grid; gap: 18px; align-content: center; box-shadow: var(--shadow-soft); }
+.loc-card address { font-style: normal; font-size: 1.12rem; line-height: 1.55; }
+.loc-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.map { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); min-height: 320px; background: var(--bg-tint); position: relative; }
+.map svg { width: 100%; height: 100%; display: block; min-height: 320px; }
+.map .cap { position: absolute; left: 14px; bottom: 12px; font-size: .75rem; color: var(--ink-soft); background: var(--glass); padding: 4px 10px; border-radius: 999px; }
+.m-block { fill: var(--bg); } .m-road { stroke: var(--bg); fill: none; stroke-linecap: round; } .m-main { stroke: var(--rose-wash); fill: none; stroke-linecap: round; }
+@media (max-width: 860px) { .loc-grid { grid-template-columns: 1fr; } }
+
+/* Contato */
+.contact-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 24px; }
+.contact-grid > * { min-width: 0; }
+.contact-list { display: grid; gap: 14px; }
+.contact-item { display: grid; grid-template-columns: 52px 1fr; gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 20px; text-decoration: none; transition: transform .25s, box-shadow .25s; }
+a.contact-item:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.contact-item .ic { width: 52px; height: 52px; border-radius: 16px; background: var(--rose-wash); display: grid; place-items: center; }
+.contact-item .ic svg { width: 24px; height: 24px; stroke: var(--accent); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.contact-item .ic svg.solid { fill: var(--accent); stroke: none; }
+.contact-item small { display: block; font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; }
+.contact-item span { font-size: 1.04rem; overflow-wrap: anywhere; }
+.hours { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(22px, 3vw, 34px); box-shadow: var(--shadow-soft); display: grid; gap: 14px; align-content: start; }
+.hours h3 { margin-bottom: 4px; }
+.hours table { width: 100%; border-collapse: collapse; font-size: .96rem; font-variant-numeric: tabular-nums; }
+.hours th, .hours td { text-align: left; padding: 11px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.hours th { font-weight: 500; padding-right: 14px; }
+.hours td { color: var(--ink-soft); text-align: right; }
+.hours tr.today th, .hours tr.today td { color: var(--accent); font-weight: 600; }
+.hours tr:last-child th, .hours tr:last-child td { border-bottom: 0; }
+@media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
+
+/* Footer */
+.footer { background: var(--bg-tint); padding-block: 56px 36px; border-top: 1px solid var(--line); }
+.foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 36px; }
+.foot-grid > * { min-width: 0; }
+.footer h4 { margin: 0 0 14px; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; }
+.footer li { margin-bottom: 8px; font-size: .96rem; }
+.footer a { text-decoration: none; color: var(--ink); }
+.footer a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+.footer .about { display: grid; gap: 14px; max-width: 38ch; color: var(--ink-soft); font-size: .95rem; }
+.copy { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--line); font-size: .85rem; color: var(--ink-soft); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+@media (max-width: 860px) { .foot-grid { grid-template-columns: 1fr; } }
+
+/* Botão flutuante */
+.fab {
+  position: fixed; z-index: 50;
+  right: calc(16px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+  background: var(--wa); color: var(--wa-fg); font-weight: 600; font-size: .95rem;
+  padding: 14px 20px 14px 16px; border-radius: 999px; box-shadow: 0 12px 28px -8px rgba(15, 100, 50, .55);
+  transition: transform .25s ease;
+}
+.fab:hover { transform: translateY(-3px); }
+.fab svg { width: 26px; height: 26px; fill: currentColor; flex: none; }
+.fab::before { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid var(--wa); animation: pulse 2.8s ease-out infinite; pointer-events: none; }
+@keyframes pulse { 0% { transform: scale(1); opacity: .55; } 70%, 100% { transform: scale(1.35); opacity: 0; } }
+@media (max-width: 480px) { .fab span { display: none; } .fab { padding: 15px; } }
+
+/* Animação ao rolar: o conteúdo já está legível em repouso */
+html.js .reveal { opacity: .55; transform: translateY(18px); transition: opacity .8s ease, transform .8s cubic-bezier(.2, .7, .2, 1); transition-delay: var(--d, 0s); }
+html.js .reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  html.js .reveal { opacity: 1; transform: none; transition: none; }
+  .fab::before { animation: none; }
+  .btn, .service, .contact-item, .fab { transition: none; }
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  <symbol id="i-tooth" viewBox="0 0 120 160"><path d="M60 22C42 6 12 14 12 52c0 30 14 40 18 70 2 16 9 26 17 8 5-12 9-22 13-22s8 10 13 22c8 18 15 8 17-8 4-30 18-40 18-70 0-38-30-46-48-30Z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#inicio" aria-label="Drª Fernanda Crestani, início">
+      <span class="brand-mark"><svg viewBox="0 0 120 160" aria-hidden="true"><use href="#i-tooth" class="f-accent"/></svg></span>
+      <span class="brand-text"><strong>Drª Fernanda Crestani</strong><small>Odontologia</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span></button>
+    <nav class="nav" id="menu" aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#localizacao">Localização</a>
+      <a href="#contato">Contato</a>
+      <a class="btn sm wa" data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agendar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- INÍCIO -->
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="status reveal" id="status" data-open="false"><i class="dot"></i><span id="status-text">Atendimento em Curitiba</span></div>
+        <h1 class="reveal" style="--d:.05s">Cuidar do seu <em>sorriso</em> com atenção e confiança.</h1>
+        <p class="lead reveal" style="--d:.1s">Atendimento personalizado, ambiente acolhedor e soluções completas para a saúde e a estética do seu sorriso. Venha conhecer uma consulta sem pressa e sem desconforto.</p>
+        <div class="hero-actions reveal" style="--d:.15s">
+          <a class="btn wa" data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agendar agora</a>
+          <a class="btn ghost" href="#servicos">Conhecer tratamentos</a>
+        </div>
+        <div class="hero-notes reveal" style="--d:.2s">
+          <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Cirurgiã-dentista e implantodontista</span>
+          <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Rua Dr. Luiz Losso Filho, Curitiba</span>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" style="--d:.1s">
+        <svg viewBox="0 0 480 540" role="img" aria-label="Ilustração de um dente em um arco rosa">
+          <path class="f-wash" d="M30 540V230a210 210 0 0 1 420 0v310Z"/>
+          <circle class="f-tint" cx="240" cy="236" r="148"/>
+          <circle class="s-accent" cx="240" cy="236" r="178" stroke-width="1.2" stroke-dasharray="2 9"/>
+          <g transform="translate(150 120) scale(1.5)">
+            <use href="#i-tooth" width="120" height="160" style="fill:var(--bg);stroke:var(--accent);stroke-width:2.4;stroke-linejoin:round"/>
+          </g>
+          <path class="s-accent" d="M120 440c60 40 180 40 240 0" stroke-width="3"/>
+          <path class="f-accent" d="M392 92l5 14 14 5-14 5-5 14-5-14-14-5 14-5Z"/>
+          <path class="f-mid" d="M78 170l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/>
+          <path class="f-mid" d="M400 330l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/>
+        </svg>
+        <div class="chip a"><i></i>Implantes dentários</div>
+        <div class="chip b"><i></i>Reabilitação oral</div>
+        <div class="chip c"><i></i>Cuidado personalizado</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <!-- Para colocar a foto: troque o conteúdo de .portrait por <img src="foto.jpg" alt="Drª Fernanda Crestani"> -->
+        <div class="portrait" id="foto-dentista">
+          <div class="ph"><b>FC</b><span>Espaço para a foto da Drª Fernanda</span></div>
+        </div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow reveal">Sobre a clínica</span>
+        <h2 class="reveal">Odontologia feita com <em>calma</em>, técnica e cuidado.</h2>
+        <p class="reveal">A clínica da Drª Fernanda Crestani oferece atendimento de qualidade, cuidado personalizado e soluções completas para a saúde e a estética do sorriso. O ambiente é moderno, confortável e acolhedor, pensado para que cada paciente tenha uma experiência tranquila.</p>
+        <p class="reveal">Com técnicas atualizadas e atenção à excelência em cada procedimento, o objetivo é cuidar de cada sorriso com profissionalismo e confiança, promovendo saúde bucal, autoestima e bem-estar.</p>
+        <ul class="facts reveal">
+          <li><span class="k">Profissional</span><span>Fernanda Crestani, cirurgiã-dentista e implantodontista</span></li>
+          <li><span class="k">Formação</span><span class="todo">Adicionar formação e especializações</span></li>
+          <li><span class="k">Registro</span><span class="todo">Adicionar número do CRO</span></li>
+          <li><span class="k">Experiência</span><span class="todo">Adicionar tempo de atuação</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="section soft" id="servicos">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow reveal">Tratamentos</span>
+        <h2 class="reveal">Cuidado completo para o seu <em>sorriso</em>.</h2>
+        <p class="lead reveal">Da avaliação inicial à reabilitação, cada tratamento começa com uma conversa e um plano pensado para você.</p>
+      </div>
+      <div class="services">
+        <article class="service reveal">
+          <div class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="s-accent" stroke-width="2.2" d="M32 56V36"/><circle class="s-accent" stroke-width="2.2" cx="32" cy="20" r="14"/><path class="s-accent" stroke-width="2.2" d="M24 20l6 6 10-12"/></svg></div>
+          <div class="body">
+            <h3>Cirurgiã-dentista</h3>
+            <p>Avaliação completa, prevenção e tratamento da saúde bucal, com um plano de cuidado individual para cada paciente.</p>
+            <a class="more" data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener">Agendar avaliação →</a>
+          </div>
+        </article>
+        <article class="service reveal" style="--d:.07s">
+          <div class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="s-accent" stroke-width="2.2" d="M20 8h24v10c0 5-4 8-12 8s-12-3-12-8Z"/><path class="s-accent" stroke-width="2.2" d="M26 30h12M27 36h10M28 42h8M30 48h4M32 52v6"/></svg></div>
+          <div class="body">
+            <h3>Implantodontia</h3>
+            <p>Especialidade que planeja e realiza a reposição de dentes ausentes com implantes, com acompanhamento em cada etapa.</p>
+            <a class="more" data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener">Agendar avaliação →</a>
+          </div>
+        </article>
+        <article class="service reveal" style="--d:.14s">
+          <div class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="s-accent" stroke-width="2.2" d="M8 26c8 20 40 20 48 0"/><path class="s-accent" stroke-width="2.2" d="M14 30v6c0 3 2 4 4 3l2-1c1-.5 2-.3 3 .6M26 38c2.5 1.2 9.500 1.200 12 0M50 30v6c0 3-2 4-4 3l-2-1c-1-.5-2-.3-3 .6"/><circle class="s-accent" stroke-width="2.2" cx="32" cy="14" r="2"/></svg></div>
+          <div class="body">
+            <h3>Reabilitação oral</h3>
+            <p>Recuperação da função, do conforto e da estética do sorriso, com soluções combinadas conforme a necessidade de cada caso.</p>
+            <a class="more" data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener">Agendar avaliação →</a>
+          </div>
+        </article>
+        <article class="service reveal" style="--d:.21s">
+          <div class="art"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="s-accent" stroke-width="2.2" d="M16 8c-5 0-9 5-8 12 1 7 5 10 6 18 .5 5 3 8 5 3 1.500-4 2.500-7 5-7"/><path class="s-accent" stroke-width="2.2" d="M44 8c5 0 9 5 8 12-1 7-5 10-6 18-.5 5-3 8-5 3-1.500-4-2.500-7-5-7"/><path class="s-accent" stroke-width="2.2" d="M24 8h16M32 50v10M27 54h10M28 58h8"/></svg></div>
+          <div class="body">
+            <h3>Implantes dentários</h3>
+            <p>Substituem a raiz do dente perdido e servem de base para coroas e próteses, devolvendo mastigação e segurança ao sorrir.</p>
+            <a class="more" data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener">Agendar avaliação →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="section" id="diferenciais">
+    <div class="wrap why-grid">
+      <div class="why-intro">
+        <span class="eyebrow reveal">Diferenciais</span>
+        <h2 class="reveal">Por que escolher a clínica da <em>Drª Fernanda</em>.</h2>
+        <p class="lead reveal">Cada consulta é pensada para que você se sinta ouvido, seguro e confortável do início ao fim.</p>
+        <div class="reveal"><a class="btn" data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agende sua consulta</a></div>
+      </div>
+      <ul class="why-list">
+        <li class="reveal">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.500-9.500-9A5.500 5.500 0 0 1 12 6a5.500 5.500 0 0 1 9.500 6c-2.500 4.500-9.500 9-9.500 9Z"/></svg></div>
+          <div><h3>Atendimento personalizado</h3><p>Seu tratamento é planejado a partir da sua história, das suas necessidades e do resultado que você deseja.</p></div>
+        </li>
+        <li class="reveal">
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+          <div><h3>Técnicas atualizadas</h3><p>Procedimentos conduzidos com métodos atuais, em busca de segurança, precisão e bons resultados.</p></div>
+        </li>
+        <li class="reveal">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3"/><path d="M2 17v-4a2 2 0 0 1 2-2 2 2 0 0 1 2 2v1h12v-1a2 2 0 0 1 2-2 2 2 0 0 1 2 2v4"/><path d="M4 17v2M20 17v2"/></svg></div>
+          <div><h3>Ambiente confortável e acolhedor</h3><p>Um espaço moderno e tranquilo, pensado para quem quer cuidar da saúde bucal sem ansiedade.</p></div>
+        </li>
+        <li class="reveal">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.500 3.400 8 8 9 4.600-1 8-4.500 8-9V6Z"/><path d="m9 12 2.200 2.200L15.500 10"/></svg></div>
+          <div><h3>Profissionalismo e excelência</h3><p>Atenção aos detalhes em cada etapa, com explicações claras e compromisso com a qualidade do cuidado.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="section soft" id="depoimentos">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow reveal">Depoimentos</span>
+        <h2 class="reveal">Quem já cuidou do sorriso <em>aqui</em>.</h2>
+      </div>
+      <!-- Substitua cada bloco abaixo por um depoimento real (com autorização do paciente). Remova a classe "quote" tracejada trocando o estilo se quiser. -->
+      <div class="quotes">
+        <figure class="quote reveal" style="margin:0">
+          <div class="mark" aria-hidden="true">“</div>
+          <blockquote>Espaço reservado para o depoimento de um paciente.</blockquote>
+          <footer><span class="av"></span><span>Nome do paciente</span></footer>
+        </figure>
+        <figure class="quote reveal" style="margin:0; --d:.08s">
+          <div class="mark" aria-hidden="true">“</div>
+          <blockquote>Espaço reservado para o depoimento de um paciente.</blockquote>
+          <footer><span class="av"></span><span>Nome do paciente</span></footer>
+        </figure>
+        <figure class="quote reveal" style="margin:0; --d:.16s">
+          <div class="mark" aria-hidden="true">“</div>
+          <blockquote>Espaço reservado para o depoimento de um paciente.</blockquote>
+          <footer><span class="av"></span><span>Nome do paciente</span></footer>
+        </figure>
+      </div>
+      <p class="q-note reveal">Adicione aqui avaliações reais de pacientes, sempre com a autorização de quem escreveu.</p>
+    </div>
+  </section>
+
+  <!-- AGENDAMENTO -->
+  <section class="section book" id="agendamento">
+    <div class="wrap book-inner">
+      <div class="book-copy">
+        <span class="eyebrow reveal">Agendamento</span>
+        <h2 class="reveal">Seu próximo sorriso começa com uma <em>conversa</em>.</h2>
+        <ul class="steps reveal">
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Toque no botão e abra a conversa no WhatsApp.</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>A mensagem já vai escrita, é só enviar.</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Combinamos o melhor dia e horário para você.</li>
+        </ul>
+        <div class="reveal"><a class="btn wa" data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Agende sua consulta</a></div>
+      </div>
+      <div class="panel reveal" style="--d:.1s">
+        <div class="eyebrow">WhatsApp</div>
+        <div class="num" data-phone>(41) 99929-3090</div>
+        <div class="status" id="status2" data-open="false"><i class="dot"></i><span id="status-text2">Atendimento em Curitiba</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO -->
+  <section class="section" id="localizacao">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow reveal">Localização</span>
+        <h2 class="reveal">Fácil de chegar, em <em>Curitiba</em>.</h2>
+      </div>
+      <div class="loc-grid">
+        <div class="loc-card reveal">
+          <address data-address>Rua Dr. Luiz Losso Filho, 1076<br>CEP 81050-430<br>Curitiba, PR</address>
+          <div class="loc-actions">
+            <a class="btn" id="maps-link" href="https://www.google.com/maps/search/?api=1&query=Rua+Dr+Luiz+Losso+Filho+1076+Curitiba+PR" target="_blank" rel="noopener">Abrir no Google Maps</a>
+            <a class="btn ghost" data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener">Fale conosco</a>
+          </div>
+        </div>
+        <!-- Para o mapa real do Google, abra o endereço no Google Maps, escolha Compartilhar › Incorporar mapa e cole o iframe no lugar do desenho abaixo (em um site publicado em hospedagem própria). -->
+        <div class="map reveal" style="--d:.1s">
+          <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa ilustrativo com a localização da clínica">
+            <rect width="600" height="400" fill="var(--bg-tint)"/>
+            <g class="m-block"><rect x="20" y="20" width="150" height="100" rx="14"/><rect x="200" y="20" width="170" height="100" rx="14"/><rect x="400" y="20" width="180" height="100" rx="14"/><rect x="20" y="150" width="150" height="100" rx="14"/><rect x="400" y="150" width="180" height="100" rx="14"/><rect x="20" y="280" width="150" height="100" rx="14"/><rect x="200" y="280" width="170" height="100" rx="14"/><rect x="400" y="280" width="180" height="100" rx="14"/></g>
+            <path class="m-main" stroke-width="22" d="M-10 200H610"/>
+            <path class="m-main" stroke-width="14" d="M185 -10V410"/>
+            <path class="m-road" stroke-width="8" d="M385 -10V410"/>
+            <g transform="translate(300 150)">
+              <ellipse cx="0" cy="62" rx="22" ry="7" fill="var(--rose-mid)" opacity=".6"/>
+              <path class="f-accent" d="M0 58C-26 26-34 14-34 0a34 34 0 0 1 68 0c0 14-8 26-34 58Z"/>
+              <circle class="f-bg" cx="0" cy="0" r="14"/>
+              <use href="#i-tooth" class="f-accent" x="-7" y="-9" width="14" height="18"/>
+            </g>
+          </svg>
+          <span class="cap">Mapa ilustrativo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section soft" id="contato">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow reveal">Contato</span>
+        <h2 class="reveal">Fale com a <em>clínica</em>.</h2>
+        <p class="lead reveal">A forma mais rápida de agendar é pelo WhatsApp. Também respondemos pelo Instagram.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-list">
+          <a class="contact-item reveal" data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener">
+            <div class="ic"><svg class="solid" viewBox="0 0 24 24"><use href="#i-wa"/></svg></div>
+            <div><small>WhatsApp</small><span data-phone>(41) 99929-3090</span></div>
+          </a>
+          <a class="contact-item reveal" style="--d:.05s" href="https://www.instagram.com/dracrestani" target="_blank" rel="noopener">
+            <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.200" cy="6.800" r=".6" fill="currentColor"/></svg></div>
+            <div><small>Instagram</small><span>@dracrestani</span></div>
+          </a>
+          <div class="contact-item reveal" style="--d:.1s">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12Z"/><circle cx="12" cy="9" r="2.500"/></svg></div>
+            <div><small>Endereço</small><span>Rua Dr. Luiz Losso Filho, 1076, CEP 81050-430, Curitiba, PR</span></div>
+          </div>
+        </div>
+        <div class="hours reveal" style="--d:.1s">
+          <h3>Horário de atendimento</h3>
+          <table><tbody id="hours-body"></tbody></table>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="about">
+        <a class="brand" href="#inicio">
+          <span class="brand-mark"><svg viewBox="0 0 120 160" aria-hidden="true"><use href="#i-tooth" class="f-accent"/></svg></span>
+          <span class="brand-text"><strong>Drª Fernanda Crestani</strong><small>Odontologia</small></span>
+        </a>
+        <p>Atendimento de qualidade, cuidado personalizado e soluções completas para a saúde e a estética do sorriso.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre">Sobre a clínica</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Fale conosco</h4>
+        <ul>
+          <li><a data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener">WhatsApp <span data-phone>(41) 99929-3090</span></a></li>
+          <li><a href="https://www.instagram.com/dracrestani" target="_blank" rel="noopener">Instagram @dracrestani</a></li>
+          <li>Rua Dr. Luiz Losso Filho, 1076<br>Curitiba, PR</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy"><span>© 2026 Drª Fernanda Crestani. Todos os direitos reservados.</span><span>Curitiba, Paraná</span></div>
+  </div>
+</footer>
+
+<a class="fab" data-wa href="https://wa.me/5541999293090" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp"><svg><use href="#i-wa"/></svg><span>Agendar pelo WhatsApp</span></a>
+
+<script>
+document.documentElement.classList.add('js');
+
+/* ====== DADOS DA CLÍNICA: edite aqui ====== */
+const CONFIG = {
+  whatsapp: '5541999293090',                 // DDI 55 + DDD 41 + número
+  phoneDisplay: '(41) 99929-3090',
+  message: 'Olá! Gostaria de agendar uma consulta odontológica e saber mais sobre os tratamentos disponíveis.',
+  // Horários por dia da semana (0 = domingo). Lista vazia = fechado.
+  hours: {
+    0: [],
+    1: [['09:00', '11:00'], ['13:30', '18:00']],
+    2: [['09:00', '11:00'], ['13:30', '18:00']],
+    3: [['09:00', '11:00'], ['13:30', '18:00']],
+    4: [['09:00', '11:00'], ['13:30', '18:00']],
+    5: [['09:00', '11:00'], ['13:30', '18:00']],
+    6: [['09:00', '12:00']]
+  }
+};
+/* ========================================= */
+
+const waUrl = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(CONFIG.message);
+document.querySelectorAll('[data-wa]').forEach(a => { a.href = waUrl; });
+document.querySelectorAll('[data-phone]').forEach(el => { el.textContent = CONFIG.phoneDisplay; });
+
+/* Menu móvel */
+const burger = document.getElementById('burger');
+const menu = document.getElementById('menu');
+function setMenu(open) {
+  menu.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', String(open));
+  burger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+}
+burger.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+/* Horários */
+const DAYS = ['Domingo', 'Segunda-feira', 'Terça-feira', 'Quarta-feira', 'Quinta-feira', 'Sexta-feira', 'Sábado'];
+const SHORT = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+const order = [1, 2, 3, 4, 5, 6, 0];
+const toMin = s => { const [h, m] = s.split(':').map(Number); return h * 60 + m; };
+
+function nowInSP() {
+  const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Sao_Paulo', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+  const get = t => parts.find(p => p.type === t).value;
+  const map = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+  return { day: map[get('weekday')], min: (Number(get('hour')) % 24) * 60 + Number(get('minute')) };
+}
+
+function renderHours(today) {
+  const body = document.getElementById('hours-body');
+  body.innerHTML = order.map(d => {
+    const slots = CONFIG.hours[d];
+    const txt = slots.length ? slots.map(s => s[0] + ' – ' + s[1]).join('<br>') : 'Fechado';
+    return '<tr' + (d === today ? ' class="today"' : '') + '><th scope="row">' + DAYS[d] + '</th><td>' + txt + '</td></tr>';
+  }).join('');
+}
+
+function statusText() {
+  const { day, min } = nowInSP();
+  for (const [a, b] of CONFIG.hours[day]) {
+    if (min >= toMin(a) && min < toMin(b)) return { open: true, text: 'Aberto agora · atende até ' + b };
+  }
+  for (const [a] of CONFIG.hours[day]) {
+    if (min < toMin(a)) return { open: false, text: 'Fechado agora · abre hoje às ' + a };
+  }
+  for (let i = 1; i <= 7; i++) {
+    const d = (day + i) % 7;
+    if (CONFIG.hours[d].length) {
+      const when = i === 1 ? 'amanhã' : SHORT[d];
+      return { open: false, text: 'Fechado agora · abre ' + when + ' às ' + CONFIG.hours[d][0][0] };
+    }
+  }
+  return { open: false, text: 'Fechado agora' };
+}
+
+function updateStatus() {
+  const s = statusText();
+  [['status', 'status-text'], ['status2', 'status-text2']].forEach(([box, txt]) => {
+    const b = document.getElementById(box), t = document.getElementById(txt);
+    if (b && t) { b.dataset.open = String(s.open); t.textContent = s.text; }
+  });
+  renderHours(nowInSP().day);
+}
+updateStatus();
+setInterval(updateStatus, 60000);
+
+/* Animação ao rolar */
+const items = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  items.forEach(el => io.observe(el));
+} else {
+  items.forEach(el => el.classList.add('in'));
+}
+</script>
